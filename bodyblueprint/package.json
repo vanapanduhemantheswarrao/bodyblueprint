@@ -1,0 +1,9 @@
+{
+  "name": "bodyblueprint",
+  "version": "1.1.0",
+  "description": "BodyBlueprint HealthHub — BMI/BMR, hydration, sleep and wellness score (static front-end).",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/logic.test.js"
+  }
+}
